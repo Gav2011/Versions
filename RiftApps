@@ -1,7 +1,7 @@
 //If the app fails to download the app or download a new update use this backup links
 
-Windows=2.0.0
-WindowsLink=https://cdn.modeminc.com/rift/win/Rift-2.0.0.exe
+Windows=2.0.1
+WindowsLink=https://cdn.modeminc.com/rift/win/Rift-2.0.1.exe
 
 Ubuntu=2.0.0
 UbuntuLink=https://cdn.modeminc.com/rift/linux/Ubuntu/Rift.AppImage
